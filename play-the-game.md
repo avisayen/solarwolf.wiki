@@ -1,0 +1,1 @@
+To play the game you need pygame. Get pygame http://pygame.org now
